@@ -1,0 +1,32 @@
+{
+  "workflow_name": "RFP Analyzer Workflow",
+  "created_at": "2026-02-13",
+  "agents": [
+    {
+      "agent_id": "698ee15c1ffc6087c4bb6bd5",
+      "name": "RFP Analyzer Agent",
+      "description": "Analyzes uploaded RFP documents to extract executive summary, key requirements, compliance items, evaluation criteria, deadlines, deliverables, and generates a bid/no-bid recommendation with reasoning",
+      "agent_role": "Expert RFP Analysis Specialist",
+      "agent_goal": "Extract comprehensive insights from RFP documents including requirements, timelines, evaluation criteria, and provide bid/no-bid recommendations",
+      "provider_id": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "698edd82869797813b07c657",
+      "rag_name": "rfp_analyzer_kb",
+      "response_schema_file": "response_schemas/rfp_analyzer_agent_response.json",
+      "agent_type": "json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698edd82869797813b07c657",
+      "rag_name": "rfp_analyzer_kb",
+      "description": "Knowledge base for RFP document analysis",
+      "agent_name": "RFP Analyzer Agent",
+      "agent_id": "698ee15c1ffc6087c4bb6bd5"
+    }
+  ],
+  "schedules": []
+}

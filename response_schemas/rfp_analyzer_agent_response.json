@@ -1,0 +1,66 @@
+{
+  "agent_name": "RFP Analyzer Agent",
+  "agent_id": "698ee15c1ffc6087c4bb6bd5",
+  "description": "Analyzes uploaded RFP documents to extract executive summary, key requirements, compliance items, evaluation criteria, deadlines, deliverables, and generates a bid/no-bid recommendation with reasoning",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executiveSummary": "string",
+    "requirements": [
+      {
+        "category": "string",
+        "description": "string",
+        "status": "string"
+      }
+    ],
+    "timeline": {
+      "submissionDeadline": "string",
+      "qaDeadline": "string",
+      "decisionDate": "string"
+    },
+    "evaluationCriteria": [
+      {
+        "name": "string",
+        "weight": "number",
+        "alignmentScore": "number"
+      }
+    ],
+    "recommendation": {
+      "decision": "string",
+      "confidenceScore": "number",
+      "reasoning": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "executiveSummary": "sample string",
+    "requirements": [
+      {
+        "category": "sample string",
+        "description": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "timeline": {
+      "submissionDeadline": "sample string",
+      "qaDeadline": "sample string",
+      "decisionDate": "sample string"
+    },
+    "evaluationCriteria": [
+      {
+        "name": "sample string",
+        "weight": 0,
+        "alignmentScore": 0
+      }
+    ],
+    "recommendation": {
+      "decision": "sample string",
+      "confidenceScore": 0,
+      "reasoning": [
+        "sample string"
+      ]
+    }
+  }
+}
